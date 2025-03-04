@@ -3,7 +3,7 @@
 ## General Questions
 
 ### What is Docker Compose Helper?
-Docker Compose Helper is a web-based tool that simplifies working with Docker Compose files by analyzing them, extracting environment variables, and helping you generate proper .env files.
+Docker Compose Helper is a web-based tool that simplifies working with Docker Compose files by analyzing them, extracting environment variables, and helping you generate proper `.env` files.
 
 ### Is Docker Compose Helper free to use?
 Yes, Docker Compose Helper is completely free and open-source under the MIT license.
